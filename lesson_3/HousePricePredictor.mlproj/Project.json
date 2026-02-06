@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2026-01-30T15:44:28Z",
+        "event" : "projectCreated",
+        "id" : "DC6D1E97-59EA-4ECE-8FD0-DECA891EDB68",
+        "subtitle" : "HousePricePredictor",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "Tengis Angrikov",
+  "createdDate" : "2026-01-30T15:44:28Z",
+  "description" : "",
+  "id" : "79861ADC-B788-4699-89DC-BB6DA017FD84",
+  "license" : "",
+  "location" : "",
+  "modifiedDate" : "2026-01-30T15:44:28Z",
+  "projectName" : "HousePricePredictor",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "generalRegresor",
+  "title" : "Tabular Regression",
+  "version" : "1.1"
+}

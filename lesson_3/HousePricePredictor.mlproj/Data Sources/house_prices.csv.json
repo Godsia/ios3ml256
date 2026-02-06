@@ -1,0 +1,41 @@
+{
+  "activityEntities" : [
+    "dataSourceMetrics",
+    [
+      {
+        "createdDate" : "2026-01-30T15:59:59Z",
+        "event" : "dataSourceMetrics",
+        "id" : "A1B800C0-6302-49E8-9354-3B9B2752E360",
+        "subtitle" : "10 Items",
+        "title" : "Data Summary"
+      }
+    ],
+    "dataSourceTrainingStarted",
+    [
+      {
+        "createdDate" : "2026-01-30T15:59:59Z",
+        "event" : "dataSourceTrainingStarted",
+        "id" : "905057FD-3F03-40F5-8BED-2E94AD53B033",
+        "subtitle" : "HousePricePredictor 1",
+        "title" : "Used By"
+      }
+    ]
+  ],
+  "createdDate" : "2026-01-30T15:57:57Z",
+  "dataPathRelativeToProjectURL" : "../../Downloads/house_prices.csv/",
+  "dataResult" : {
+    "createdDate" : "2026-01-30T15:57:57Z",
+    "dataSourceID" : "8BE7C340-A645-4B7F-98E7-577F92B4EA2A",
+    "dataURL" : "file:///Users/tengisangrikov/Downloads/house_prices.csv"
+  },
+  "dataURL" : "file:///Users/tengisangrikov/Downloads/house_prices.csv",
+  "experimentIDs" : [
+    "66DD6E99-5FEA-4CC3-BEED-C4A790D2FD42"
+  ],
+  "id" : "8BE7C340-A645-4B7F-98E7-577F92B4EA2A",
+  "modifiedDate" : "2026-01-30T15:59:59Z",
+  "pathType" : 0,
+  "preferredFilename" : "house_prices.csv",
+  "title" : "house_prices.csv",
+  "version" : "1.0"
+}

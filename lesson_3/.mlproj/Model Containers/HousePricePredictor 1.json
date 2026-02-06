@@ -1,0 +1,315 @@
+{
+  "activityEntities" : [
+    "trainingDataAdded",
+    [
+      {
+        "createdDate" : "2026-01-30T15:57:57Z",
+        "event" : "trainingDataAdded",
+        "id" : "847F2341-6C41-4358-901C-7272FF5030E7",
+        "subtitle" : "house_prices.csv",
+        "title" : "Training Data Added"
+      }
+    ],
+    "trainingStarted",
+    [
+      {
+        "createdDate" : "2026-01-30T15:59:59Z",
+        "event" : "trainingStarted",
+        "id" : "FDFCFE8B-16ED-4D30-AFBA-8EECFD173741",
+        "subtitle" : "HousePricePredictor 1",
+        "title" : "Training Started"
+      }
+    ],
+    "experimentCreated",
+    [
+      {
+        "createdDate" : "2026-01-30T15:44:29Z",
+        "event" : "experimentCreated",
+        "id" : "B2D13F21-EAD7-488B-A91D-33AC36CDBB2F",
+        "subtitle" : "HousePricePredictor 1",
+        "title" : "Model Source Created"
+      }
+    ],
+    "trainingFinished",
+    [
+      {
+        "createdDate" : "2026-01-30T15:59:59Z",
+        "event" : "trainingFinished",
+        "id" : "096969E1-76D8-4F1B-9BB3-D3B5ACE28DCC",
+        "subtitle" : "HousePricePredictor 1",
+        "title" : "Training Completed"
+      }
+    ]
+  ],
+  "contentDataResult" : {
+    "createdDate" : "2026-01-30T15:57:57Z"
+  },
+  "createdDate" : "2026-01-30T15:44:29Z",
+  "evaluationContainerEntity" : {
+    "createdDate" : "2026-01-30T15:59:59Z",
+    "evaluationEntities" : [
+      {
+        "analysedDataType" : "none",
+        "createdDate" : "2026-01-30T15:59:59Z",
+        "dataResult" : {
+
+        },
+        "id" : "71f36f33-9583-4ae5-a408-07d816d9c127"
+      }
+    ],
+    "id" : "b622ced3-6a76-4109-adc4-c118aad00f26",
+    "modifiedDate" : "2026-01-30T15:59:59Z",
+    "previewType" : "tabularRegressor",
+    "testingEvaluationEntity" : {
+      "analysedDataType" : "none",
+      "createdDate" : "2026-01-30T15:44:29Z",
+      "dataResult" : {
+        "createdDate" : "2026-01-30T15:57:57Z"
+      },
+      "id" : "0d505880-ac9c-4e72-840d-99592849935c"
+    },
+    "trainingEvaluationEntity" : {
+      "analysedDataType" : "none",
+      "createdDate" : "2026-01-30T15:44:29Z",
+      "dataResult" : {
+        "createdDate" : "2026-01-30T15:57:57Z",
+        "dataAnalysis" : {
+          "classifierAnalysis" : {
+
+          },
+          "issues" : [
+            {
+              "description" : "Data has 10 rows",
+              "severity" : "info"
+            }
+          ],
+          "objectDetectorAnalysis" : {
+            "details" : {
+
+            }
+          },
+          "summary" : {
+            "canUseValidation" : 0,
+            "maximum" : 10500000,
+            "minimum" : 3200000,
+            "sampleCount" : 10
+          }
+        },
+        "dataSourceID" : "8BE7C340-A645-4B7F-98E7-577F92B4EA2A",
+        "dataURL" : "file:///Users/tengisangrikov/Downloads/house_prices.csv",
+        "itemsCount" : 10
+      },
+      "dataSourceID" : "8BE7C340-A645-4B7F-98E7-577F92B4EA2A",
+      "evaluationResult" : {
+        "generalRegressor" : {
+          "maximumError" : 1745050,
+          "rootMeanSquaredError" : 646637.6667392107
+        }
+      },
+      "id" : "325dcb06-61df-4def-85a2-59bfdee84242"
+    },
+    "validationEvaluationEntity" : {
+      "analysedDataType" : "auto",
+      "createdDate" : "2026-01-30T15:44:29Z",
+      "dataResult" : {
+        "createdDate" : "2026-01-30T15:57:57Z"
+      },
+      "evaluationResult" : {
+        "generalRegressor" : {
+          "maximumError" : 363911.5,
+          "rootMeanSquaredError" : 363911.5
+        }
+      },
+      "id" : "e04921d9-039f-40d1-b103-c4d2df8111c6"
+    }
+  },
+  "evaluationEntity" : {
+    "analysedDataType" : "none",
+    "dataResult" : {
+
+    },
+    "id" : "23432660-afa9-45ff-84f0-fef621779793"
+  },
+  "evaluationState" : "uninitialized",
+  "id" : "66DD6E99-5FEA-4CC3-BEED-C4A790D2FD42",
+  "modelEntity" : {
+    "createdDate" : "2026-01-30T15:44:29Z",
+    "experimentID" : "66DD6E99-5FEA-4CC3-BEED-C4A790D2FD42",
+    "id" : "8A3668DF-BD4B-458E-AEE5-00B5BEC96FF6",
+    "modelURL" : "Models/HousePricePredictor%201.mlmodel",
+    "modifiedDate" : "2026-01-30T15:44:29Z",
+    "title" : "",
+    "version" : "1.0"
+  },
+  "modifiedDate" : "2026-01-30T15:59:59Z",
+  "preferredFilename" : "HousePricePredictor 1",
+  "settingEntity" : {
+    "algorithmType" : "maxEnt",
+    "augmentations" : [
+
+    ],
+    "featureNames" : [
+      "area",
+      "total_rooms",
+      "bathrooms",
+      "garage_spaces",
+      "distance_to_center",
+      "floor",
+      "build_year"
+    ],
+    "generalRegressorType" : {
+      "auto" : {
+
+      }
+    },
+    "handActionClassifierAugmentations" : [
+
+    ],
+    "handPoseClassifierAugmentations" : [
+
+    ],
+    "harVideoAugmentations" : 0,
+    "seedType" : "default",
+    "styleTransferAlgorithmType" : "image",
+    "suggestedColumnTypes" : [
+      "Int",
+      "Int",
+      "Int",
+      "Int",
+      "Double",
+      "Int",
+      "Int",
+      "Int"
+    ],
+    "suggestedColumnValues" : [
+      "75, 120, 55, 90, 65, 110, 85, 95, 70, 130",
+      "3, 4, 2, 3, 3, 4, 3, 3, 2, 5",
+      "2, 3, 1, 2, 2, 2, 2, 2, 1, 3",
+      "1, 2, 0, 1, 0, 2, 1, 2, 1, 2",
+      "2,50, 1,20, 3,80, 1,50, 2,80, 0,80, 3,20, 2,00, 4,50, 1,00",
+      "5, 3, 8, 2, 12, 1, 7, 4, 9, 2",
+      "2 010, 2 015, 2 005, 2 018, 2 012, 2 020, 2 008, 2 016, 2 003, 2 019",
+      "4 500 000, 8 500 000, 3 200 000, 6 800 000, 4 800 000, 9 200 000, 5 200 000, 7 200 000, 3 800 000, 10 500 000"
+    ],
+    "suggestedColumns" : [
+      "area",
+      "total_rooms",
+      "bathrooms",
+      "garage_spaces",
+      "distance_to_center",
+      "floor",
+      "build_year",
+      "price"
+    ],
+    "targetColumn" : "price",
+    "taskType" : "generalRegresor",
+    "transferLearningEmbeddingType" : "dynamic"
+  },
+  "snapshotRole" : {
+    "withoutSnapshots" : 0
+  },
+  "state" : "trained",
+  "title" : "HousePricePredictor 1",
+  "trainingEntity" : {
+    "analysedDataType" : "datasource",
+    "checkpointMetrics" : {
+
+    },
+    "dataResult" : {
+      "columnTypes" : [
+        "Int",
+        "Int",
+        "Int",
+        "Int",
+        "Double",
+        "Int",
+        "Int",
+        "Int"
+      ],
+      "columnValues" : [
+        "75, 120, 55, 90, 65, 110, 85, 95, 70, 130",
+        "3, 4, 2, 3, 3, 4, 3, 3, 2, 5",
+        "2, 3, 1, 2, 2, 2, 2, 2, 1, 3",
+        "1, 2, 0, 1, 0, 2, 1, 2, 1, 2",
+        "2,50, 1,20, 3,80, 1,50, 2,80, 0,80, 3,20, 2,00, 4,50, 1,00",
+        "5, 3, 8, 2, 12, 1, 7, 4, 9, 2",
+        "2 010, 2 015, 2 005, 2 018, 2 012, 2 020, 2 008, 2 016, 2 003, 2 019",
+        "4 500 000, 8 500 000, 3 200 000, 6 800 000, 4 800 000, 9 200 000, 5 200 000, 7 200 000, 3 800 000, 10 500 000"
+      ],
+      "columns" : [
+        "area",
+        "total_rooms",
+        "bathrooms",
+        "garage_spaces",
+        "distance_to_center",
+        "floor",
+        "build_year",
+        "price"
+      ],
+      "createdDate" : "2026-01-30T15:57:57Z",
+      "dataAnalysis" : {
+        "classifierAnalysis" : {
+
+        },
+        "issues" : [
+          {
+            "description" : "Data has 10 rows",
+            "severity" : "info"
+          }
+        ],
+        "objectDetectorAnalysis" : {
+          "details" : {
+
+          }
+        },
+        "summary" : {
+          "canUseValidation" : 0,
+          "maximum" : 10500000,
+          "minimum" : 3200000,
+          "sampleCount" : 10
+        }
+      },
+      "dataSourceID" : "8BE7C340-A645-4B7F-98E7-577F92B4EA2A",
+      "dataURL" : "file:///Users/tengisangrikov/Downloads/house_prices.csv",
+      "itemsCount" : 10
+    },
+    "dataSourceID" : "8BE7C340-A645-4B7F-98E7-577F92B4EA2A",
+    "featureExtractionCheckpointMayBeAvailable" : false,
+    "finishTime" : "2026-01-30T15:59:59Z",
+    "progress" : [
+
+    ],
+    "snapshottableCheckpoints" : {
+
+    },
+    "startTime" : "2026-01-30T15:59:59Z",
+    "trainingAccuracy" : 646637.6667392107,
+    "trainingResults" : {
+      "generalRegressor" : {
+        "maximumError" : 1745050,
+        "rootMeanSquaredError" : 646637.6667392107
+      }
+    },
+    "validationAccuracy" : 363911.5,
+    "validationResults" : {
+      "generalRegressor" : {
+        "maximumError" : 363911.5,
+        "rootMeanSquaredError" : 363911.5
+      }
+    }
+  },
+  "validationEntity" : {
+    "analysedDataType" : "auto",
+    "dataResult" : {
+      "createdDate" : "2026-01-30T15:57:57Z"
+    },
+    "splitOptions" : {
+      "strategy" : {
+        "automatic" : {
+
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

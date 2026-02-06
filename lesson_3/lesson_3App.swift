@@ -1,14 +1,19 @@
 //
-//  lesson_3App.swift
-//  lesson_3
+// MortgageMLCalculatorApp.swift
+// MortgageMLCalculator
 //
-//  Created by Tengis Angrikov on 30.01.2026.
+// Created by Tengis Angrikov on 30.01.2026.
 //
 
 import SwiftUI
 
 @main
-struct lesson_3App: App {
+struct MortgageMLCalculatorApp: App {
+    init() {
+        // Подавляем системные предупреждения о constraints в консоли
+        UserDefaults.standard.set(false, forKey: "_UIConstraintBasedLayoutLogUnsatisfiable")
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
